@@ -4,13 +4,13 @@ import BottomNav from '@/components/BottomNav';
 import AppInitializer from '@/components/AppInitializer';
 
 export const metadata: Metadata = {
-  title: 'ধিকর ট্র্যাকার',
-  description: 'দৈনিক ধিকর ও আযকার ট্র্যাক করুন',
+  title: 'জিকির আযকার',
+  description: 'দৈনিক জিকির ও আযকার ট্র্যাক করুন',
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'ধিকর ট্র্যাকার',
+    title: 'জিকির ট্র্যাকার',
   },
 };
 

@@ -1,7 +1,7 @@
 {
-  "name": "ধিকর ট্র্যাকার",
-  "short_name": "ধিকর",
-  "description": "দৈনিক ধিকর ও আযকার ট্র্যাক করুন",
+  "name": "জিকির আযকার",
+  "short_name": "জিকির",
+  "description": "দৈনিক জিকির ও আযকার ট্র্যাক করুন",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f9fafb",
